@@ -1,23 +1,15 @@
-# OpenAI-specific skill source
+# OpenAI 专用技能源
 
-`skills/egm-in-chat/` supplies the document workflow for the existing EGM
-OpenAI plugin. It has no separate manifest, identity, or release archive.
+`skills/egm-in-chat/` 为现有的 EGM OpenAI 插件提供文档工作流。它没有单独的清单（manifest）、身份标识或发布归档。
 
-Build the same package for ChatGPT web and desktop:
+为 ChatGPT 网页版和桌面版构建同一个包：
 
 ```sh
 python3 scripts/pack_plugin.py --target openai --output /tmp/egm-chatgpt
 ```
 
-The packer puts this skill at `skills/egm-in-chat/` alongside the eight canonical
-EGM skills in `egm-openai.zip`, for nine OpenAI skills. The Claude archive and
-repository-based coding-harness installs have eight skills.
+打包器会将此技能放在 `skills/egm-in-chat/` 中，与 `egm-openai.zip` 中的八个标准 EGM 技能并列，共计九个 OpenAI 技能。Claude 归档以及基于仓库的编码 harness 安装包含八个技能。
 
-v0.2.0 includes both `egm-lite` for small repository-backed engineering tasks
-and `egm-in-chat` for document work. Engineering Lite checks the tools required
-by its active phase; its Goldfish reviews still require isolated subagents.
+v0.2.0 同时包含用于小型仓库工程任务的 `egm-lite` 和用于文档工作的 `egm-in-chat`。Engineering Lite 会检查其当前阶段所需的工具；其 Goldfish 评审仍需要隔离的子智能体。
 
-`egm-in-chat` uses same-context critique. Full workflows check the current
-chat's tools before starting; independent review requires verified isolated
-subagents. See the [design](../docs/designs/egm_chat.md) and
-[testing instructions](../docs/codex.md#test-a-local-package).
+`egm-in-chat` 使用同上下文评审（same-context critique）。完整工作流会在启动前检查当前对话可用的工具；独立评审则需要经过验证的隔离子智能体。请参阅[设计文档](../docs/designs/egm_chat.md)和[测试说明](../docs/codex.md#test-a-local-package)。

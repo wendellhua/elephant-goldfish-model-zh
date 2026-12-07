@@ -1,70 +1,42 @@
-# Accessibility
+# 无障碍
 
-We want people with disabilities to be able to use and contribute to the
-Elephant-Goldfish Model (EGM). Accessibility reports and contributions are
-welcome.
+我们希望残障人士能够使用 Elephant-Goldfish Model（EGM）并为其做出贡献。欢迎提交无障碍问题报告和改进贡献。
 
-## Scope and goals
+## 范围与目标
 
-This statement covers the repository's documentation, shared skill content,
-and the [EGM website](https://egm.dev).
+本声明涵盖本仓库的文档、共享的技能内容以及 [EGM 网站](https://egm.dev)。
 
-Our goal for the website is the Web Content Accessibility Guidelines
-[WCAG 2.2 Level AA](https://www.w3.org/TR/WCAG22/).
-This is a target, not a claim of verified conformance.
+我们对网站的目标是符合 [WCAG 2.2 Level AA](https://www.w3.org/TR/WCAG22/)（Web 内容无障碍指南 2.2 级 AA）。
+这是一个目标，而不是经过验证的合规声明。
 
-Priorities include keyboard access, visible focus, readable text, sufficient
-contrast, clear headings and links, text alternatives, and reduced motion.
-For documentation and generated reports, prefer plain language and text that
-does not depend on color or a diagram alone to convey meaning.
+重点事项包括：键盘访问、可见的焦点、可读的文字、足够的对比度、清晰的标题和链接、文本替代内容，以及减少动态效果。对于文档和生成的报告，应优先使用平实的语言，并避免仅依靠颜色或图表来传达含义的文字。
 
-## Environments and current limits
+## 运行环境与当前限制
 
-EGM provides Markdown skills and documentation. Its interactive experience
-runs inside a coding agent or host application. See the
-[harness guide](docs/harnesses.md) for installation and verification limits.
-Host support does not establish accessibility support.
+EGM 提供 Markdown 格式的技能和文档。其交互体验运行在编码智能体或宿主应用程序中。有关安装与验证的限制，请参阅 [harness 指南](docs/harnesses.md)。宿主应用的支持情况并不能证明其具备无障碍支持。
 
-The website includes a skip link, keyboard focus styles, and reduced-motion
-styles. These features do not establish that every page is accessible.
-This statement does not certify any browser, screen reader, terminal, or
-host application combination. A comprehensive accessibility audit and
-assistive-technology test matrix have not been established for this statement.
+网站包含跳过链接、键盘焦点样式以及减少动态效果的样式。这些功能并不能证明每个页面都是无障碍的。本声明不对任何浏览器、屏幕阅读器、终端或宿主应用的组合作出认证。本声明尚未建立全面的无障碍审核以及辅助技术测试矩阵。
 
-Known limits include:
+已知限制包括：
 
-- Host applications control their own chat, terminal, and plugin interfaces.
-  EGM cannot correct every barrier in those interfaces.
-- Model-generated documents may contain unclear text, complex tables, or
-  diagrams without adequate text explanations. Human review is still needed.
-- Automated unit and build checks do not establish keyboard usability,
-  screen reader support, or WCAG conformance.
+- 宿主应用控制其自身的聊天、终端和插件界面。EGM 无法消除这些界面中的每一个障碍。
+- 模型生成的文档可能包含表述不清的文字、复杂的表格，或缺少充分文字说明的图表。仍需人工审阅。
+- 自动化的单元测试和构建检查无法证明键盘可用性、屏幕阅读器支持或 WCAG 合规性。
 
-The source documentation can be read as Markdown when a rendered view is
-difficult to use. You can also ask your coding agent for a plain-text report
-or a text explanation of a diagram. These options may help, but do not
-replace fixing the underlying barrier.
+当渲染后的视图难以使用时，可以将源文档以 Markdown 格式阅读。你也可以请求编码智能体提供纯文本报告或图表的文字说明。这些方式可能有所帮助，但不能替代修复底层障碍。
 
-## Report an accessibility barrier
+## 报告无障碍障碍
 
-Use the [bug report template](https://github.com/google/elephant-goldfish-model/issues/new?template=bug_report.md)
-and identify the report as an accessibility issue. Include what you can:
+请使用 [bug 报告模板](https://github.com/google/elephant-goldfish-model/issues/new?template=bug_report.md)，并将报告标注为无障碍问题。请尽量提供以下信息：
 
-- The page, document, skill, or task affected.
-- What you expected and what prevented you from completing the task.
-- Steps to reproduce, including keyboard actions when relevant.
-- Browser or host, operating system, and assistive technology versions.
-- Whether a workaround exists and whether the barrier blocks a core task.
+- 受影响的页面、文档、技能或任务。
+- 你的预期，以及是什么阻止你完成任务。
+- 复现步骤，相关时请包括键盘操作。
+- 浏览器或宿主、操作系统以及辅助技术的版本。
+- 是否存在变通方法，以及该障碍是否阻碍核心任务。
 
-Screenshots and recordings are optional. Do not include credentials, private
-project content, or medical information. Reports do not need to name a WCAG
-criterion or include a proposed fix.
+截图和录屏为可选项。请勿包含凭据、私人项目内容或医疗信息。报告无需指明 WCAG 标准条款，也无需提供修复方案。
 
-## Contribute accessibility improvements
+## 贡献无障碍改进
 
-Follow the [contributing guide](CONTRIBUTING.md). Describe the barrier and
-record the checks performed. For website changes, check keyboard navigation,
-focus visibility, zoom and reflow, and affected screen reader behavior when
-possible. State any checks that could not be performed. Use automated checks
-alongside manual testing, and provide text alternatives for meaningful images
-and diagrams.
+请遵循[贡献指南](CONTRIBUTING.md)。描述障碍并记录所做的检查。对于网站改动，应在可能的情况下检查键盘导航、焦点可见性、缩放与重排，以及受影响的屏幕阅读器行为。请说明无法完成的检查。应将自动化检查与人工测试结合使用，并为有意义的图片和图表提供文本替代内容。
